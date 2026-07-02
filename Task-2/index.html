@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book an Orthopaedic Consultation | OrthoNow</title>
+
+<meta name="description" content="Get an expert orthopaedic opinion for knee and back pain. Book your consultation at OrthoNow.">
+
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#0b6efd">
+
+<meta property="og:title" content="OrthoNow Consultation">
+
+<meta property="og:description" content="Book expert orthopaedic consultation online.">
+
+<meta property="og:type" content="website">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f8fb;
+color:#222;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1150px;
+margin:auto;
+}
+
+header{
+background:#fff;
+padding:18px 0;
+box-shadow:0 2px 8px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#0b6efd;
+}
+.call-btn{
+text-decoration:none;
+background:white;
+color:#0d3b66;
+padding:12px 22px;
+border-radius:8px;
+border:2px solid #0d3b66;
+font-weight:bold;
+transition:.3s;
+}
+
+.call-btn:hover{
+background:#0d3b66;
+color:#fff;
+}
+
+.cta-top{
+text-decoration:none;
+background:#18a558;
+color:#fff;
+padding:12px 22px;
+border-radius:8px;
+font-weight:bold;
+transition:.3s;
+}
+
+.cta-top:hover{
+background:#138548;
+}
+
+.hero{
+padding:70px 0;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+h1{
+font-size:42px;
+line-height:1.2;
+color:#0d3b66;
+margin-bottom:20px;
+}
+
+.subtitle{
+font-size:20px;
+color:#555;
+margin-bottom:30px;
+}
+
+.hero-points{
+margin:30px 0;
+}
+.point{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:15px;
+font-size:20px;
+font-weight:600;
+color:#0d3b66;
+}
+
+.point span{
+font-size:24px;
+}
+
+.trust{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.trust-box{
+background:#fff;
+padding:20px;
+min-width:160px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.form-card{
+background:#fff;
+padding:35px;
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,.10);
+}
+
+.form-card h2{
+margin-bottom:20px;
+color:#0d3b66;
+}
+
+.form-card p{
+margin-bottom:20px;
+color:#666;
+}
+
+input,
+select{
+width:100%;
+padding:15px;
+margin-bottom:18px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+background:#fff;
+outline:none;
+}
+
+input:focus,
+select:focus{
+border-color:#0b6efd;
+}
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:8px;
+background:#18a558;
+color:#fff;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#138548;
+}
+
+#thankyou{
+display:none;
+text-align:center;
+padding:20px;
+color:green;
+font-size:22px;
+font-weight:bold;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:50px;
+color:#0d3b66;
+}
+
+.features{
+padding:70px 0;
+background:#fff;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.feature-card{
+background:#f7fbff;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+text-align:center;
+}
+.feature-card h3{
+margin-bottom:15px;
+color:#0b6efd;
+}
+
+.cta-section{
+padding:70px 20px;
+text-align:center;
+background:#0d3b66;
+color:#fff;
+}
+
+.cta-bottom{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#18a558;
+color:#fff;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+}
+
+.cta-bottom:hover{
+background:#138548;
+}
+
+.doctor-section{
+padding:80px 0;
+background:#eef7ff;
+}
+
+.doctor-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.doctor-card{
+background:#fff;
+padding:35px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.doctor-img{
+width:220px;
+height:220px;
+margin:auto;
+border-radius:50%;
+background:#d9e8ff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:80px;
+}
+.location-section{
+padding:70px 0;
+background:#f5f8fb;
+}
+
+.location-grid{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.location{
+background:#fff;
+padding:30px;
+width:250px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+font-size:20px;
+font-weight:600;
+transition:.3s;
+}
+
+.location:hover{
+transform:translateY(-5px);
+}
+
+.location a{
+text-decoration:none;
+color:#0d3b66;
+font-weight:bold;
+}
+
+.location a:hover{
+color:#0b6efd;
+}
+
+.guide-section{
+padding:70px 0;
+background:#fff;
+}
+
+.guide-section .form-card{
+max-width:600px;
+margin:auto;
+}
+
+.guide-section .cta-top{
+display:inline-block;
+margin-top:10px;
+text-align:center;
+width:100%;
+}
+
+footer{
+background:#111;
+color:#fff;
+text-align:center;
+padding:30px;
+font-size:15px;
+line-height:1.8;
+}
+
+.whatsapp-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+width:65px;
+height:65px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:34px;
+color:#fff;
+text-decoration:none;
+box-shadow:0 8px 18px rgba(0,0,0,.25);
+z-index:9999;
+transition:.3s;
+}
+
+.whatsapp-btn:hover{
+transform:scale(1.08);
+background:#1ebe5d;
+}
+@media(max-width:768px){
+
+.hero-grid{
+grid-template-columns:1fr;
+}
+
+h1{
+font-size:34px;
+}
+
+.subtitle{
+font-size:18px;
+}
+
+.trust{
+justify-content:center;
+}
+
+.feature-grid{
+grid-template-columns:1fr;
+}
+
+.doctor-grid{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.location-grid{
+flex-direction:column;
+align-items:center;
+}
+
+.location{
+width:90%;
+}
+
+.mobile-cta{
+display:block;
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:#18a558;
+padding:18px;
+text-align:center;
+z-index:999;
+}
+
+.mobile-cta a{
+color:white;
+font-size:20px;
+font-weight:bold;
+text-decoration:none;
+}
+
+body{
+padding-bottom:80px;
+}
+
+.point{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container navbar">
+
+<div class="logo">
+OrthoNow
+</div>
+
+<div>
+
+<a href="tel:+9118001234567"
+id="callBtn"
+class="call-btn">
+
+📞 Call Now
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div>
+
+<h1>
+
+Get Expert Relief
+
+<br>
+
+from Knee & Back Pain
+
+</h1>
+
+<p class="subtitle">
+
+Book an orthopaedic consultation with experienced specialists across Bengaluru, Hyderabad and Chennai.
+
+</p>
+
+<div class="hero-points">
+
+<div class="point">
+
+<span>✅</span>
+
+Same-Day Appointment
+
+</div>
+
+<div class="point">
+
+<span>✅</span>
+
+No Long Waiting Time
+
+</div>
+
+<div class="point">
+
+<span>✅</span>
+
+Trusted by 20,000+ Patients
+
+</div>
+
+</div>
+
+<div class="trust">
+
+    <div class="trust-box">
+    
+    ⭐⭐⭐⭐⭐
+    
+    <br><br>
+    
+    <strong>4.8 / 5</strong>
+    
+    <br>
+    
+    Google Rating
+    
+    </div>
+    
+    <div class="trust-box">
+    
+    🏥
+    
+    <br><br>
+    
+    <strong>9 Clinics</strong>
+    
+    <br>
+    
+    Across South India
+    
+    </div>
+    
+    <div class="trust-box">
+    
+    👨‍⚕️
+    
+    <br><br>
+    
+    <strong>20,000+</strong>
+    
+    <br>
+    
+    Happy Patients
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    <div class="form-card" id="form">
+    
+    <h2>
+    
+    Book Your Consultation
+    
+    </h2>
+    
+    <p>
+    
+    Fill in your details and our care team will call you within 30 minutes.
+    
+    </p>
+    
+    <form id="consultationForm">
+    
+    <label for="clinic">
+    
+    Select Clinic
+    
+    </label>
+    
+    <select id="clinic" required>
+    
+    <option value="">
+    
+    Select Clinic
+    
+    </option>
+    
+    <option>Bengaluru - Indiranagar</option>
+    
+    <option>Bengaluru - Whitefield</option>
+    
+    <option>Hyderabad - Banjara Hills</option>
+    
+    <option>Hyderabad - Gachibowli</option>
+    
+    <option>Chennai - Adyar</option>
+    
+    <option>Chennai - Anna Nagar</option>
+    
+    </select>
+    
+    <input
+    type="text"
+    id="name"
+    placeholder="Enter Your Name"
+    required>
+    
+    <input
+    type="tel"
+    id="phone"
+    placeholder="Enter Mobile Number"
+    maxlength="10"
+    required>
+    
+    <button type="submit">
+    
+    Book Consultation
+    
+    </button>
+    
+    </form>
+    
+    <div id="thankyou">
+    
+    <h2>
+    
+    🎉 Consultation Request Submitted
+    
+    </h2>
+    
+    <br>
+    
+    <p>
+    
+    Thank you for contacting OrthoNow.
+    
+    </p>
+    
+    <br>
+    
+    <p>
+    
+    Our care coordinator will call you within 30 minutes.
+    
+    </p>
+    
+    <br>
+    
+    <a href="index.html">
+    
+    Return Home
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    <!-- WHY CHOOSE US -->
+
+<section class="features">
+
+    <div class="container">
+    
+    <h2 class="section-title">
+    
+    Why Choose OrthoNow?
+    
+    </h2>
+    
+    <div class="feature-grid">
+    
+    <div class="feature-card">
+    
+    <h3>Experienced Specialists</h3>
+    
+    <p>
+    Our orthopaedic doctors have years of experience treating knee, back and joint pain with evidence-based care.
+    </p>
+    
+    </div>
+    
+    <div class="feature-card">
+    
+    <h3>Same-Day Consultation</h3>
+    
+    <p>
+    Quick appointments across all our clinics for working professionals and emergency cases.
+    </p>
+    
+    </div>
+    
+    <div class="feature-card">
+    
+    <h3>Advanced Diagnosis</h3>
+    
+    <p>
+    Digital X-Ray, MRI guidance and personalized treatment plans for faster recovery.
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- TESTIMONIALS -->
+    
+    <section class="features">
+    
+    <div class="container">
+    
+    <h2 class="section-title">
+    
+    Trusted by Thousands of Patients
+    
+    </h2>
+    
+    <div class="feature-grid">
+    
+    <div class="feature-card">
+    
+    ⭐⭐⭐⭐⭐
+    
+    <h3>Verified Patient</h3>
+    
+    <p>
+    
+    Excellent doctors. My knee pain improved within weeks.
+    
+    </p>
+    
+    </div>
+    
+    <div class="feature-card">
+    
+    ⭐⭐⭐⭐⭐
+    
+    <h3>Verified Patient</h3>
+    
+    <p>
+    
+    Very professional consultation and smooth appointment process.
+    
+    </p>
+    
+    </div>
+    
+    <div class="feature-card">
+    
+    ⭐⭐⭐⭐⭐
+    
+    <h3>Verified Patient</h3>
+    
+    <p>
+    
+    Highly recommended for back pain treatment.
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- DOCTOR -->
+    
+    <section class="doctor-section">
+    
+    <div class="container doctor-grid">
+    
+    <div>
+    
+    <div class="doctor-img">
+    
+    👨‍⚕️
+    
+    </div>
+    
+    </div>
+    
+    <div class="doctor-card">
+    
+    <h2>
+    
+    Meet Our Orthopaedic Specialists
+    
+    </h2>
+    
+    <br>
+    
+    <p>
+    
+    Our experienced orthopaedic consultants specialize in knee pain, back pain, sports injuries and joint replacement.
+    
+    </p>
+    
+    <br>
+    
+    <ul>
+    
+    <li>✔ 15+ Years Experience</li>
+    
+    <li>✔ Same-Day Consultation</li>
+    
+    <li>✔ Trusted by 20,000+ Patients</li>
+    
+    <li>✔ Personalized Treatment Plans</li>
+    
+    </ul>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- CTA -->
+    
+    <section class="cta-section">
+    
+    <div class="container">
+    
+    <h2>
+    
+    Don't Let Pain Slow You Down
+    
+    </h2>
+    
+    <p>
+    
+    Book your consultation today and receive expert guidance from OrthoNow specialists.
+    
+    </p>
+    
+    <a href="#form" class="cta-bottom">
+    
+    Book Consultation
+    
+    </a>
+    
+    </div>
+    
+    </section>
+    <!-- LATEST ARTICLES -->
+
+<section class="features">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Latest Articles
+        </h2>
+
+        <div class="feature-grid">
+
+            <!-- Article 1 -->
+
+            <div class="feature-card">
+
+                <h3>
+                    5 Signs Your Knee Pain Needs a Specialist
+                </h3>
+
+                <p>
+                    Learn when persistent knee pain requires expert orthopaedic care.
+                </p>
+
+                <br>
+
+                <a href="blog1.html">
+                    Read More →
+                </a>
+
+            </div>
+
+            <!-- Article 2 -->
+
+            <div class="feature-card">
+
+                <h3>
+                    How to Prevent Back Pain While Working
+                </h3>
+
+                <p>
+                    Simple posture and ergonomic tips to reduce everyday back pain.
+                </p>
+
+                <br>
+
+                <a href="blog2.html">
+                    Read More →
+                </a>
+
+            </div>
+
+            <!-- Article 3 -->
+
+            <div class="feature-card">
+
+                <h3>
+                    When Should You Visit an Orthopaedic Doctor?
+                </h3>
+
+                <p>
+                    Know the warning signs before pain becomes severe.
+                </p>
+
+                <br>
+
+                <a href="blog3.html">
+                    Read More →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    
+    <!-- FAQ -->
+    
+    <section class="features">
+    
+    <div class="container">
+    
+    <h2 class="section-title">
+    
+    Frequently Asked Questions
+    
+    </h2>
+    
+    <div class="feature-card">
+    
+    <h3>
+    
+    How soon can I get an appointment?
+    
+    </h3>
+    
+    <p>
+    
+    Usually within the same day depending on doctor availability.
+    
+    </p>
+    
+    </div>
+    
+    <br>
+    
+    <div class="feature-card">
+    
+    <h3>
+    
+    Do you treat sports injuries?
+    
+    </h3>
+    
+    <p>
+    
+    Yes. We provide treatment for ligament injuries, knee pain, shoulder injuries and sports rehabilitation.
+    
+    </p>
+    
+    </div>
+    
+    <br>
+    
+    <div class="feature-card">
+    
+    <h3>
+    
+    Which cities are covered?
+    
+    </h3>
+    
+    <p>
+    
+    Bengaluru, Hyderabad and Chennai.
+    
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- PATIENT GUIDE -->
+    
+    <section class="guide-section">
+    
+    <div class="container">
+    
+    <h2 class="section-title">
+    
+    Download Free Patient Guide
+    
+    </h2>
+    
+    <p style="text-align:center;margin-bottom:30px;color:#555;">
+    
+    Download our free Orthopaedic Patient Guide before your consultation.
+    
+    </p>
+    
+    <div class="form-card">
+    
+    <input
+    type="text"
+    id="guideName"
+    placeholder="Enter Your Name">
+    
+    <input
+    type="tel"
+    id="guidePhone"
+    placeholder="Enter Mobile Number">
+    
+    <a
+    href="patient-guide.pdf"
+    download
+    id="downloadGuideBtn"
+    class="cta-top">
+    
+    Download Patient Guide
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- CLINICS -->
+    
+    <section class="location-section">
+    
+    <div class="container">
+    
+    <h2 class="section-title">
+    
+    Our Clinics
+    
+    </h2>
+    
+    <div class="location-grid">
+    
+    <div class="location">
+    
+    <a href="bengaluru.html">
+    
+    📍 Bengaluru
+    
+    </a>
+    
+    </div>
+    
+    <div class="location">
+    
+    <a href="hyderabad.html">
+    
+    📍 Hyderabad
+    
+    </a>
+    
+    </div>
+    
+    <div class="location">
+    
+    <a href="chennai.html">
+    
+    📍 Chennai
+    
+    </a>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    <!-- FOOTER -->
+    
+    <footer>
+    
+    <p>
+    
+    Working Hours: Mon–Sat | 8:00 AM – 8:00 PM
+    
+    </p>
+    
+    <br>
+    
+    <h2>
+    
+    OrthoNow
+    
+    </h2>
+    
+    <br>
+    
+    Trusted Orthopaedic Care Across South India
+    
+    <br><br>
+    
+    📍 Bengaluru | Hyderabad | Chennai
+    
+    <br><br>
+    
+    ☎ +91 1800-123-4567
+    
+    <br><br>
+    
+    © 2026 OrthoNow Healthcare
+    
+    </footer>
+    
+    <a
+    id="whatsappBtn"
+    class="whatsapp-btn"
+    href="https://wa.me/9118001234567"
+    target="_blank"
+    aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp">
+    
+    <i class="fab fa-whatsapp"></i>
+    
+    </a>
+    
+    <div class="mobile-cta">
+    
+    <a href="#form">
+    
+    Book Consultation
+    
+    </a>
+    
+    </div>
+    <script>
+
+        window.dataLayer = window.dataLayer || [];
+        
+        const form = document.getElementById("consultationForm");
+        
+        form.addEventListener("submit",function(e){
+        
+        e.preventDefault();
+        
+        const name=document.getElementById("name").value.trim();
+        
+        const phone=document.getElementById("phone").value.trim();
+        
+        const clinic=document.getElementById("clinic").value;
+        
+        if(clinic===""){
+        
+        alert("Please select a clinic");
+        
+        return;
+        
+        }
+        
+        if(name.length<3){
+        
+        alert("Please enter your full name");
+        
+        return;
+        
+        }
+        
+        if(!/^[6-9]\d{9}$/.test(phone)){
+        
+        alert("Please enter a valid 10-digit mobile number");
+        
+        return;
+        
+        }
+        
+        window.dataLayer.push({
+        
+        event:"consultation_form_submitted",
+        
+        form_name:"Consultation Landing Page",
+        
+        lead_source:"Google Ads",
+        
+        clinic_location:clinic,
+        
+        page_type:"Landing Page",
+        
+        patient_name:name,
+        
+        phone_number:phone,
+        
+        timestamp:new Date().toISOString()
+        
+        });
+        
+        console.log("GTM Event Fired");
+        
+        console.table(window.dataLayer);
+        
+        form.style.display="none";
+        
+        document.getElementById("thankyou").style.display="block";
+        
+        });
+        
+        document.getElementById("downloadGuideBtn").addEventListener("click",function(){
+        
+        const name=document.getElementById("guideName").value.trim();
+        
+        const phone=document.getElementById("guidePhone").value.trim();
+        
+        if(name==="" || phone===""){
+        
+        alert("Please enter your Name and Mobile Number");
+        
+        return;
+        
+        }
+        
+        window.dataLayer.push({
+        
+        event:"patient_guide_download",
+        
+        patient_name:name,
+        
+        phone_number:phone,
+        
+        guide_name:"OrthoNow Patient Guide",
+        
+        timestamp:new Date().toISOString()
+        
+        });
+        
+        console.log("Patient Guide Download");
+        
+        console.table(window.dataLayer);
+        
+        });
+        
+        document.getElementById("whatsappBtn").addEventListener("click",function(){
+        
+        window.dataLayer.push({
+        
+        event:"whatsapp_chat_started",
+        
+        page_location:"landing_page",
+        
+        timestamp:new Date().toISOString()
+        
+        });
+        
+        console.log("WhatsApp Click");
+        
+        });
+        
+        document.getElementById("callBtn").addEventListener("click",function(){
+        
+        window.dataLayer.push({
+        
+        event:"call_now_clicked",
+        
+        page_location:"landing_page",
+        
+        timestamp:new Date().toISOString()
+        
+        });
+        
+        console.log("Call Button Click");
+        
+        });
+        
+        window.addEventListener("scroll",function(){
+        
+        let scrollPercent=Math.round(
+        
+        (window.scrollY/(document.body.scrollHeight-window.innerHeight))*100
+        
+        );
+        
+        if(scrollPercent>=50 && !window.blogTracked){
+        
+        window.blogTracked=true;
+        
+        window.dataLayer.push({
+        
+        event:"blog_scroll_50",
+        
+        scroll_depth:"50%"
+        
+        });
+        
+        console.log("Blog Scroll Event");
+        
+        }
+        
+        });
+        
+        </script>
+        
+        </body>
+        
+        </html>
